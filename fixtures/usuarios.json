@@ -1,1 +1,14 @@
-
+{
+  "loginValido": {
+    "usuario": "aluno.teste@escola.edu.br",
+    "senha": "SenhaFicticia123!"
+  },
+  "senhaIncorreta": {
+    "usuario": "aluno.teste@escola.edu.br",
+    "senha": "SenhaErrada000"
+  },
+  "camposVazios": {
+    "usuario": "",
+    "senha": ""
+  }
+}
